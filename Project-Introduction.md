@@ -85,7 +85,7 @@ Let players rotate, zoom, move, and examine objects in a dedicated inspect viewp
 
 ## Sense / Pulse System
 
-[RESIM]
+<img width="960" height="516" alt="Sense" src="https://github.com/user-attachments/assets/417a6e7d-e6a9-4b55-b9fb-d4718a91f32b" />
 
 A stylish, expanding decal effect that reveals interactable objects around the player.
 
@@ -101,7 +101,8 @@ A stylish, expanding decal effect that reveals interactable objects around the p
 
 ## Zone Interaction System
 
-[RESIM]
+<img width="480" height="258" alt="ZoneInteract" src="https://github.com/user-attachments/assets/5a4918a6-eb68-4ce3-99e0-520893be2fa8" />
+<img width="480" height="258" alt="ZoneInteract1" src="https://github.com/user-attachments/assets/a3f2e149-b7a1-43b5-b029-702223a6d58c" />
 
 Create dynamic world interactions with three built-in zone behaviors:
 
