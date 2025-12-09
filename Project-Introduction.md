@@ -116,7 +116,7 @@ Create dynamic world interactions with three built-in zone behaviors:
 
 ## Why Choose Interact System?
 
-✔ No Widget Components → up to 300% better performance
+`✔ No Widget Components → up to 300% better performance`
 ✔ 100% Multiplayer compatible
 ✔ Fully modular — plug only what you need
 ✔ Clean, readable API
