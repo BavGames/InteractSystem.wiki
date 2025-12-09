@@ -101,8 +101,8 @@ A stylish, expanding decal effect that reveals interactable objects around the p
 
 ## Zone Interaction System
 
-<img width="480" height="258" alt="ZoneInteract" src="https://github.com/user-attachments/assets/5a4918a6-eb68-4ce3-99e0-520893be2fa8" />
-<img width="480" height="258" alt="ZoneInteract1" src="https://github.com/user-attachments/assets/a3f2e149-b7a1-43b5-b029-702223a6d58c" />
+<img width="412" height="258" alt="ZoneInteract" src="https://github.com/user-attachments/assets/5a4918a6-eb68-4ce3-99e0-520893be2fa8" />
+<img width="412" height="258" alt="ZoneInteract1" src="https://github.com/user-attachments/assets/a3f2e149-b7a1-43b5-b029-702223a6d58c" />
 
 Create dynamic world interactions with three built-in zone behaviors:
 
