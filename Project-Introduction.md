@@ -1,82 +1,138 @@
 Welcome to the BavGames - Interact System wiki!
 
-Interact System – Advanced Interaction, Marker, Sense & Inspect Framework
+## Interact System
+**Advanced Interaction, Marker, Sense & Inspect Framework for Unreal Engine**
 
-Interact System is a lightweight, high-performance and fully Blueprint-friendly interaction framework designed for Unreal Engine.
-Unlike the classic Widget Component approach, it operates completely independently and is optimized for maximum performance.
+[RESIM]
 
-Whether you’re building a single-player or multiplayer game, this system delivers all the modern interaction features seen in today’s AAA titles.
+## 🚀 What Is Interact System?
 
-Key Features
-🎮 Smart Interaction System
+Interact System is a high-performance, widget-component-free, and fully Blueprint-friendly interaction framework designed for Unreal Engine.
+It brings AAA-quality interaction mechanics to both single-player and multiplayer games while keeping performance extremely high.
 
-Automatically detects the object the player is looking at, manages Focus/Unfocus states, and fully supports Press/Hold interaction logic.
-Thanks to UInteractInterface, any actor in your game can be made “interactable” within seconds.
+> Lightweight, modular, optimized — perfect for any UE project.
 
-🎯 High-Performance Marker System
+***
+### **Core Features**
+***
 
-Instead of relying on Widget Components, the system renders markers through a LocalPlayerSubsystem-powered optimized UI pipeline.
+## Smart Interaction System
 
-Clamp-to-screen and offscreen arrow indicators
+[RESIM]
 
-Automatic size scaling based on distance
+* Automatic forward tracing
 
-Single centralized update loop (high FPS)
+* Focus / Unfocus events
 
-Clean multiplayer replication
+* Press & Hold interaction types
 
-Even hundreds of markers on screen won’t affect performance.
+* Actor-based data system (FInteractDisplayInfo)
 
-👁️ 3D Inspect System
+* Powered by a universal interface (UInteractInterface)
 
-When interacting with an item, players can examine it through a dedicated Inspect screen:
+> Any actor can become interactable in just seconds.
 
-Rotate
+## Ultra-Fast Marker System (No Widget Components!)
 
-Zoom
+[RESIM]
 
-Move
+The marker system is rendered entirely through LocalPlayerSubsystem, eliminating the performance costs of Widget Components.
 
-View in detail
+**Features:**
 
-Fully local, smooth, and immersion-friendly.
+* On-screen & off-screen indicators
 
-🔵 Sense / Ping System
+* Auto-scaling by distance
 
-Sends out a radial scan that reveals nearby interactable objects—similar to Witcher senses, Cyberpunk scanners, or survival-game ping systems.
+* Clamp-to-screen logic
 
-Animated expanding decal
+* 100% multiplayer ready replication
 
-Multi-sphere trace detection
+* Extremely optimized update loop (single subsystem tick)
 
-Cooldown & usage control
+> Even hundreds of markers on screen — still smooth.
 
-📍 Zone Interaction System
+## 3D Inspect System
 
-Create meaningful world interactions using discovery, cooldown, and reset-on-leave behavior types.
+[RESIM]
 
-Entering zones triggers messages, XP rewards, icons, sounds
+Let players rotate, zoom, move, and examine objects in a dedicated inspect viewport.
 
-Cooldowns with UI updates
+* Uses a custom AInspectActor
 
-Reset timers when players leave
+* Renders via SceneCaptureComponent2D
 
-Local or global zone removal
+* Automatically disables player input during inspect
 
-This system helps bring your world to life in a dynamic, reactive way.
+* Fully local; zero multiplayer issues
 
-Why Use This System?
+> Just like modern survival, RPG and extraction shooter games.
 
-No Widget Components → Up to 300% better performance
+## Sense / Pulse System
 
-Fully multiplayer-ready
+[RESIM]
 
-Completely modular
+A stylish, expanding decal effect that reveals interactable objects around the player.
 
-Extremely easy to integrate
+* Expanding pulse animation
 
-Blueprint-friendly
+* Multi-sphere detect system
 
-Designed with modern AAA interaction standards in mind
+* Optional debug mode
 
-Interact System brings a polished, intuitive, and professional interaction experience to your projects with minimal effort.
+* Cooldown support
+
+> Inspired by features seen in games like The Witcher, Cyberpunk 2077, and EFT.
+
+## Zone Interaction System
+
+[RESIM]
+
+Create dynamic world interactions with three built-in zone behaviors:
+
+1. **Discovery Zone**
+
+* Shows XP, message, icon, sound, etc.
+
+* Optional local or global remove
+
+* Reset delay support
+
+2. **Cooldown Destroy Zone**
+
+* Starts cooldown when entered
+
+* On finish → destroys itself
+
+3. **Cooldown Reset-On-Leave Zone**
+
+* Cooldown pauses when leaving
+
+* If player doesn’t return → resets fully
+
+* Highly dynamic area logic
+
+> Perfect for exploration, quests, survival mechanics, level design triggers and more.
+
+## Why Choose Interact System?
+
+✔ No Widget Components → up to 300% better performance
+✔ 100% Multiplayer compatible
+✔ Fully modular — plug only what you need
+✔ Clean, readable API
+✔ Designed for AAA-quality interaction
+✔ Blueprint ready, C++ optimized
+
+## Ideal For
+
+* Survival Games
+
+* RPG / Action Games
+
+* Extraction Shooters
+
+* Co-op & Multiplayer Projects
+
+* Open World Exploration
+
+* Anything requiring high-performance UI indicators
