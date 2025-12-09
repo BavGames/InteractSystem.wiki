@@ -6,7 +6,7 @@ Welcome to the BavGames - Interact System wiki!
 [RESIM]
 
 
-## 🚀 What Is Interact System?
+## What Is Interact System?
 
 Interact System is a high-performance, widget-component-free, and fully Blueprint-friendly interaction framework designed for Unreal Engine.
 It brings AAA-quality interaction mechanics to both single-player and multiplayer games while keeping performance extremely high.
