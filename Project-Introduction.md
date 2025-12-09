@@ -13,7 +13,7 @@ It brings AAA-quality interaction mechanics to both single-player and multiplaye
 > Lightweight, modular, optimized — perfect for any UE project.
 
 ***
-### **Core Features**
+`### **Core Features**`
 ***
 
 ## Smart Interaction System
