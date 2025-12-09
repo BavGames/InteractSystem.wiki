@@ -69,7 +69,8 @@ The marker system is rendered entirely through LocalPlayerSubsystem, eliminating
 
 ## 3D Inspect System
 
-[RESIM]
+<img width="960" height="512" alt="InspectSystem" src="https://github.com/user-attachments/assets/e18f33a9-377e-463c-87ec-638b36240bce" />
+
 
 Let players rotate, zoom, move, and examine objects in a dedicated inspect viewport.
 
