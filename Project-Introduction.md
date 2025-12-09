@@ -1,1 +1,1 @@
-Welcome to the BavGames- Interact System wiki!
+Welcome to the BavGames - Interact System wiki!
