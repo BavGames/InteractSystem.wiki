@@ -12,8 +12,11 @@ It brings AAA-quality interaction mechanics to both single-player and multiplaye
 
 > Lightweight, modular, optimized — perfect for any UE project.
 
+
+
+
 ***
-### **Core Features** <p style="text-align: center;">Centered text</p>
+### **CORE FEATURES**
 ***
 
 ## Smart Interaction System
