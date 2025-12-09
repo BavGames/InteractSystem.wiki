@@ -5,6 +5,7 @@ Welcome to the BavGames - Interact System wiki!
 
 [RESIM]
 
+
 ## 🚀 What Is Interact System?
 
 Interact System is a high-performance, widget-component-free, and fully Blueprint-friendly interaction framework designed for Unreal Engine.
@@ -13,10 +14,14 @@ It brings AAA-quality interaction mechanics to both single-player and multiplaye
 > Lightweight, modular, optimized — perfect for any UE project.
 
 
-
+[![](https://img.shields.io/badge/DISCORD-blue?style=for-the-badge)](https://discord.gg/nkAWDqfMm2)
+[![](https://img.shields.io/badge/FAB-blueviolet?style=for-the-badge)](https://www.fab.com/tr/sellers/BavGames)
+[![](https://img.shields.io/badge/YOUTUBE-red?style=for-the-badge)](https://www.youtube.com/@bavgames_)
+[![](https://img.shields.io/badge/INSTAGRAM-orange?style=for-the-badge)](https://www.instagram.com/bavgames_/)
+[![](https://img.shields.io/badge/Lib.rs-lightgrey?style=for-the-badge)](https://lib.rs/crates/redant)
 
 ***
-### **CORE FEATURES**
+### **$\textcolor{yellow}{CORE\ FEATURES}$**
 ***
 
 ## Smart Interaction System
