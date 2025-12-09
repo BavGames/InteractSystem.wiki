@@ -25,7 +25,7 @@ It brings AAA-quality interaction mechanics to both single-player and multiplaye
 ***
 <div align="center">
 
-### **$\textcolor{yellow}{CORE\ FEATURES}$**
+### **$\textcolor{yellow}{💡CORE\ FEATURES💡}$**
 
 </div>
 
