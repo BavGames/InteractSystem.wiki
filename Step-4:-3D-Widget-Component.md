@@ -27,59 +27,57 @@ It eliminates unnecessary component clutter.
 
 It provides a cleaner overall architecture.
 
-### Unreal Engine’in Widget Component’i Gereksiz Draw Call Üretiyor
+### Unreal Engine’s Widget Component Generates Unnecessary Draw Calls
 
-Standart UWidgetComponent, sahnede sürekli çizilen bir 3D UI elemanıdır.
-**Bu şu maliyetleri taşır:**
+The standard **UWidgetComponent** is a 3D UI element that is continuously drawn in the scene.
+**This comes with several costs:**
 
-* Sürekli render edilmesi gereken bir quad/mesh,
-* Slate/UMG güncellemeleri,
-* World space widget’larında ek draw-call artışı.
+* A quad/mesh that must be rendered every frame,
+* Ongoing Slate/UMG updates,
+* Additional draw-call overhead for world-space widgets.
 
-Haritada 10–20 Zone bile olsa bu maliyet artmaya başlar.
+Even with just 10–20 Widget in the level, these costs start to add up.
 
-### Bizim özel çözümümüzde:
+### In our custom solution:
 
-Hiçbir widget sahnede çizilmez,
+* No widget is ever rendered directly in the scene,
+* All UI updates are handled through a single widget,
+* As a result, draw calls, overdraw, and render cost are completely eliminated.
 
-Tüm UI güncellemeleri tek bir widget üzerinden yapılır,
+This provides a significant performance advantage, especially in large maps or multiplayer projects.
 
-Böylece draw call, overdraw ve render cost tamamen ortadan kalkar.
+### **Unreal’s Widget Component Depends on Tick**
 
-Bu, özellikle büyük haritalarda ve multiplayer projelerde çok büyük performans avantajı sağlar.
+When **UWidgetComponent** is used in screen-space mode:
 
-### Unreal’ın Widget Component’i Tick’e Bağımlı
+* Tick cannot be disabled; if you disable it, the widget becomes invisible.
+* Each widget runs its own Tick function.
+* With many widgets in the level, this creates unnecessary CPU overhead.
 
-UWidgetComponent screen-space modunda kullanıldığında:
 
-* Tick kapatılamaz, kapatırsan widget görünmez.
-* Her widget kendi Tick’ini çalıştırır.
-* Çok sayıda widget olduğunda gereksiz CPU yükü oluşur.
+In our custom widget system:
 
-Bizim özel widget sistemimizde:
+* Tick is not required,
+* All UI updates are handled through a single event or timer within the Subsystem,
+* This allows even hundreds of zones to be managed efficiently from one central point.
 
-* Tick zorunlu değildir,
-* Tüm UI güncellemeleri Subsystem üzerindeki tek bir event/timer ile yapılır,
-* Böylece yüzlerce zone bile olsa tek noktadan yönetilir.
+This results in a much more scalable structure.
 
-Yani çok daha ölçeklenebilir bir yapı elde edilir.
+### **Conclusion**
 
-### Sonuç
+The reasons we chose to use a custom Widget Component system are:
 
-Özel Widget Component sistemini tercih etmemizin sebebi:
+* A single component handles both UI and interaction,
+* It completely removes draw call and render overhead,
+* It centralizes Tick usage, resulting in higher performance,
+* It provides clean and automatic handling of multiplayer UI behavior.
 
-* Tek bir komponent ile hem UI hem etkileşim çözümü
-* Draw call ve render maliyetlerini tamamen ortadan kaldırması
-* Tick kullanımını tek noktaya indirerek yüksek performans sağlaması
-* Multiplayer UI davranışlarının otomatik ve temiz yönetilmesi
-
-Sonuç olarak, Unreal Engine’in standart widget sistemi yerine
-daha hafif, daha hızlı, daha temiz ve multiplayer uyumlu bir çözüm geliştirilmiş oldu.
+As a result, we created a solution that is lighter, faster, cleaner, and fully multiplayer-friendly compared to Unreal Engine’s standard widget system.
 
 
 ***
 <div align="center">
 
-### **$\textcolor{yellow}{💡NASIL\ KULLANILIR💡}$**
+### **$\textcolor{yellow}{💡HOW\ TO\ USE💡}$**
 
 </div>
