@@ -1,4 +1,4 @@
-Welcome to the BavGames - Interact System wiki!
+**Welcome to the BavGames - Interact System wiki!**
 
 ## Interact System
 **Advanced Interaction, Marker, Sense & Inspect Framework for Unreal Engine**
