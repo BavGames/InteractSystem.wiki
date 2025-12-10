@@ -42,4 +42,33 @@ Finally, connect the **Interact Action** function to the key event.
 The component setup is now ready.
 Now let’s configure the component settings.
 
-Component Settings
+***
+
+> [!TIP]  
+> **Component Settings**
+
+Click on the **Interact Component** once from your character’s Components panel.
+
+<img width="600" height="370" alt="image" src="https://github.com/user-attachments/assets/4f3d421c-57ad-43a8-b02a-58182679177a" />
+
+In the right-side **Details** panel, locate the **Interact System** category and find the **Interact Widget Class** section.
+Search for **WBP_HUD_Interact**, select the widget that appears, and save your blueprint.
+
+Your **Interact Component** is now fully set up and ready to use.
+
+<img width="600" height="372" alt="image" src="https://github.com/user-attachments/assets/c07d1d86-8fbd-4cf6-a2d8-973cf6fc193c" />
+
+If you wish, you can adjust the other settings to fit your needs:
+
+* **Trace Distance (600):** The interaction range.
+* **Trace Interval:** Interaction update frequency (recommended: **0.12**).
+* **Trace Channel:** The collision channel used for detecting interactable actors.
+  If you have a custom channel, you may select it as well.
+
+If you want to visualize the interaction system, you can enable **Debug Trace**.
+
+***
+
+> [!TIP]  
+> **Etkileşime geçmek istediğiniz aktörlerin ayarları**
+
