@@ -14,7 +14,6 @@ UWidgetComponent’in kendisi bir etkileşim bölgesi içermez.
 Eğer onu kullansaydık:
 
 * Ayrı bir Sphere veya Box Collision Component
-
 * Ayrı bir Widget Component oluşturmak zorunda kalacaktık.
 
 **Bizim özel komponentimiz:**
@@ -31,9 +30,7 @@ Standart UWidgetComponent, sahnede sürekli çizilen bir 3D UI elemanıdır.
 **Bu şu maliyetleri taşır:**
 
 * Sürekli render edilmesi gereken bir quad/mesh,
-
 * Slate/UMG güncellemeleri,
-
 * World space widget’larında ek draw-call artışı.
 
 Haritada 10–20 Zone bile olsa bu maliyet artmaya başlar.
@@ -53,17 +50,13 @@ Bu, özellikle büyük haritalarda ve multiplayer projelerde çok büyük perfor
 UWidgetComponent screen-space modunda kullanıldığında:
 
 * Tick kapatılamaz, kapatırsan widget görünmez.
-
 * Her widget kendi Tick’ini çalıştırır.
-
 * Çok sayıda widget olduğunda gereksiz CPU yükü oluşur.
 
 Bizim özel widget sistemimizde:
 
 * Tick zorunlu değildir,
-
 * Tüm UI güncellemeleri Subsystem üzerindeki tek bir event/timer ile yapılır,
-
 * Böylece yüzlerce zone bile olsa tek noktadan yönetilir.
 
 Yani çok daha ölçeklenebilir bir yapı elde edilir.
