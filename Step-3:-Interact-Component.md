@@ -72,60 +72,70 @@ If you want to visualize the interaction system, you can enable **Debug Trace**.
 > [!TIP]  
 > **Settings for actors you want to make interactable**
 
-Bir actörü etkileşimli yapmak için actörünüzün blueprint sınıfını açın ve class settings butonuna basın
+To make an actor interactable, open the blueprint of your actor and click the **Class Settings** button.
 
 <img width="600" height="486" alt="image" src="https://github.com/user-attachments/assets/f8f896a1-81d6-4897-b959-6ac236d6ce9b" />
 
-Açılan details panelinden ınterfaces bölümünü bulup Implemented Interfaces kategorisindeki add butonuna basın çıkan arama kutusuna InteractInterface yazın burda çıkan InteractInterface sınıfını seçin
+In the **Details** panel that appears, locate the **Interfaces** section.
+Under **Implemented Interfaces**, click **Add**, then type **InteractInterface** into the search box.
+Select the **InteractInterface** from the results.
 
 <img width="600" height="294" alt="image" src="https://github.com/user-attachments/assets/3350b4c2-0c75-4ae8-8702-65310d3cc5a5" />
 
-Actörünüzün sol tarafında fonksiyonlar bölümünün altında Interfaces bölümüne interact sistemine ait fonksiyonlar eklenecektir
+Under the **Functions** section on the left side of your actor’s blueprint, a new **Interfaces** category will appear containing the functions of the Interaction System.
 
-Sarı fonksiyonlar tetiklenebilir eventler
-Gri olanlar çağrılabilir bilgi tutan fonksiyonlar
+* **Yellow functions** are event functions that will be triggered by the system.
+* **Gray functions** are callable functions that provide information to the system.
 
 <img width="600" height="452" alt="image" src="https://github.com/user-attachments/assets/15c42314-1fb7-44de-99a1-c1d321181d1e" />
 
-İlk yapmamız gereken "Can Interact" fonksiyonuna çift tıklayıp etkileşim durumunu açmak
+The first thing you need to do is double-click the **Can Interact** function and enable the interaction state.
 
 <img width="600" height="448" alt="image" src="https://github.com/user-attachments/assets/2aed1865-0f1e-4c85-9620-5198aa9f5203" />
 
-Şimdi "Get Interact Display Info" fonksiyonuna çift tıklayıp Actörün bilgilerini doldurabiliriz 
+Now, double-click the **Get Interact Display Info** function so you can fill in the actor’s interaction data.
 
-Önce return valueden Make Interact Display Info çekelim buraya sağ tıklayıp değişkende oluşturabilirsiniz
+First, drag off from the **Return Value** pin and create a **Make Interact Display Info** node.
+(You can also right-click anywhere in the graph and create it manually.)
 
 <img width="600" height="479" alt="image" src="https://github.com/user-attachments/assets/e0979925-51ba-498c-b36f-2117cc38fd52" />
 
-Burda actörünüz bir envanter itemi ise envanter datasını çekip bağlayabilirsiniz
+If your actor is an inventory item, you can pull its inventory data here and connect it to the fields.
 
-Bir item iconu ekleyebilirsiniz item iconu yoksa tuş iconuda ekleyebilirsiniz tasarım tamamen size ait 
-İtem ismi ve item hakkında bilgi ekleyebilirsiniz
-İnteract Tipi "Press" yaparsanız hızlı etkileşimli bir actörünüz olur İnteract Tipini "hold" yaparsanız WBP_HUD_Interact bunu algılayıp etkileşim sistemi için progress barı aktifleşitrecektir
+You can assign an **item icon**; if there is no item icon, you can also use a **key icon** instead — the visual design is entirely up to you.
+You can also set the **item name** and **a short description** about the item.
 
-<img width="591" height="532" alt="image" src="https://github.com/user-attachments/assets/a07bcbc9-0850-4d75-9b23-fa0fea504046" />
+If you set the **Interact Type** to **“Press”**, the actor will use a quick interaction.
+If you set the **Interact Type** to **“Hold”**, `WBP_HUD_Interact` will detect this and automatically enable a **progress bar** for the interaction.
 
-Şimdi Eventlere geçelim Sarı renkli eventlere çift tıklarsanız eventler otomatik event grapınıza eklenir
+<img width="600" height="532" alt="image" src="https://github.com/user-attachments/assets/a07bcbc9-0850-4d75-9b23-fa0fea504046" />
 
-Burda ınteract Eventi karakterimizde bağladığımız "Interact Action" fonksiyonunun karşılığıdır
-On Focus Start Actöre baktığınızda tetiklenir
-On Focus End Actöre bakmayı bıraktığınızda tetiklenir
+Now let’s move on to the **Events**.
+If you double-click the yellow events, they will automatically be added to your Event Graph.
 
-Bunları kendi proje fikrinize göre kullanabilirsiniz
+* **Interact Event** → This is the counterpart of the **“Interact Action”** function you connected on your character.
+* **On Focus Start** → Fires when the player looks at the actor.
+* **On Focus End** → Fires when the player stops looking at the actor.
 
-On Focus Start ve On Focus End multiplayerda sadece oyuncunun kendisinde tetiklenir suncuya bilgi iletmez eğer iletmesini istiyorsanız bir multicast eventi bağlamanız gerekiyor
+You can use these however you want depending on your game design.
 
-Interact Eventi ise sunucu tarafından tetikleniyor
+**Important (Multiplayer Note):**
+`On Focus Start` and `On Focus End` are **only triggered for the local player**. They do **not** send information to the server.
+If you need the server to know when focus starts/ends, you must call a **Multicast** or **Server RPC** yourself.
 
-<img width="630" height="403" alt="image" src="https://github.com/user-attachments/assets/09a189e5-1a4c-4694-9131-c987c1c3e968" />
+The **Interact Event**, however, **is triggered on the server**.
+
+Now you can drag your actor into the level and start testing it.
+
+<img width="600" height="403" alt="image" src="https://github.com/user-attachments/assets/09a189e5-1a4c-4694-9131-c987c1c3e968" />
 
 
 ***
 
 
 > [!TIP]  
-> **Pluginde tüm bu sistemler için örnek actörler mevcut**
+> **The plugin includes **example actors** for all these systems, so you can easily review, test, and adapt them for your own project.**
 
-<img width="595" height="301" alt="image" src="https://github.com/user-attachments/assets/e6c3c436-c3ce-4eb8-8c59-0e0453e9f51c" />
+<img width="600" height="301" alt="image" src="https://github.com/user-attachments/assets/e6c3c436-c3ce-4eb8-8c59-0e0453e9f51c" />
 
 
