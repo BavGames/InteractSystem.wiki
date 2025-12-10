@@ -86,7 +86,7 @@ Let players rotate, zoom, move, and examine objects in a dedicated inspect viewp
 
 ## Sense / Pulse System
 
-<img width="960" height="516" alt="Sense" src="https://github.com/user-attachments/assets/417a6e7d-e6a9-4b55-b9fb-d4718a91f32b" />
+<img width="960" height="516" alt="Sense" src="https://github.com/user-attachments/assets/52303959-a85a-4dd3-813c-416a2cb0b4ae" />
 
 A stylish, expanding decal effect that reveals interactable objects around the player.
 
