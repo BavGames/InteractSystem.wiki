@@ -1,5 +1,7 @@
 **Installing the Plugin**
 
+***
+
 Install the plugin to your engine from the Unreal Engine Marketplace.
 
 Open your project.
