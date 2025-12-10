@@ -3,7 +3,7 @@ Images related to the Interact System
 
 ***
 
-### Interact System
+### INTERACT SYSTEM
 
 <img width="960" height="512" alt="WorldInteract_Chest" src="https://github.com/user-attachments/assets/c767852d-2f13-479b-a91e-050631412bdf" />
 
@@ -32,4 +32,9 @@ Images related to the Interact System
 ### ZONE INTERACT SYSTEM
 
 <img width="960" height="512" alt="ZoneInteract1" src="https://github.com/user-attachments/assets/ddb8ccfc-5f1c-410c-8937-7f9581f4e78c" />
+
 <img width="960" height="512" alt="ZoneInteract" src="https://github.com/user-attachments/assets/00f413b7-3281-4a6c-8b26-9ce6797efa0c" />
+
+### INSPECT INTERACT SYSTEM
+
+<img width="960" height="512" alt="InspectSystem" src="https://github.com/user-attachments/assets/d4a5c664-b5d3-483f-976e-af3d9e547014" />
