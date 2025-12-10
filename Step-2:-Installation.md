@@ -8,6 +8,8 @@ Navigate to **Edit → Plugins** in your project.
 
 <img width="496" height="439" alt="image" src="https://github.com/user-attachments/assets/2b233200-06d0-43fb-9ba0-571cce1545b0" />
 
+***
+
 From here, enable the **Interact System** plugin located under **Project → Other.**
 
 After enabling it, you will need to restart your project.
