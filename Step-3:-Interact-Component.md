@@ -70,5 +70,5 @@ If you want to visualize the interaction system, you can enable **Debug Trace**.
 ***
 
 > [!TIP]  
-> **Etkileşime geçmek istediğiniz aktörlerin ayarları**
+> **Settings for actors you want to make interactable**
 
