@@ -1,5 +1,7 @@
 **Interact Component**
 
+<img width="186" height="26" alt="image" src="https://github.com/user-attachments/assets/46bb8391-8d04-4978-b723-e33200567fe4" />
+
 ***
 
 All features are tied to the **Interact Component**, so the first step is to add the **Interact Component** to your **character**.
