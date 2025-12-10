@@ -133,7 +133,7 @@ Now you can drag your actor into the level and start testing it.
 ***
 
 
-> [!TIP]  
+> [!NOTE]  
 > **The plugin includes **example actors** for all these systems, so you can easily review, test, and adapt them for your own project.**
 
 <img width="600" height="301" alt="image" src="https://github.com/user-attachments/assets/e6c3c436-c3ce-4eb8-8c59-0e0453e9f51c" />
