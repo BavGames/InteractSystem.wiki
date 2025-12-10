@@ -6,25 +6,26 @@
 
 [All features are tied to the **Interact Component**, so the first step is to add the **Interact Component** to your **character**.](https://github.com/BavGames/InteractSystem/wiki/Step-3:-Interact-Component)
 
-**Widget Component özel bir component olduğu için biraz ondan bahsedelim neden özel widget component kullandık:**
+**Let’s briefly talk about the Widget Component, since it is a custom component, and explain why we chose to use a custom Widget Component:**
 
-Bu projede Unreal Engine’in standart UWidgetComponent bileşenini kullanmak yerine, kendi özel Interact Widget Component sistemimizi tercih ettik. Bunun temel sebepleri hem performans hem de kullanım kolaylığıyla ilgilidir.
 
-Ekstra Collision Component Kullanmaya Gerek Kalmadı
+In this project, instead of using Unreal Engine’s standard **UWidgetComponent**, we chose to implement our own custom **Interact Widget Component** system. The main reasons for this decision are performance and ease of use.
 
-UWidgetComponent’in kendisi bir etkileşim bölgesi içermez.
-Eğer onu kullansaydık:
+No need for an extra Collision Component
 
-* Ayrı bir Sphere veya Box Collision Component
-* Ayrı bir Widget Component oluşturmak zorunda kalacaktık.
+The **UWidgetComponent** itself does not include an interaction area.
+If we had used it, we would have needed to create:
 
-**Bizim özel komponentimiz:**
+* A separate Sphere or Box Collision Component
+* A separate Widget Component
 
-Widget + Interaction Component’i tek bir yerde birleştiriyor.
+**Our custom component:**
 
-Gereksiz component karmaşasını ortadan kaldırıyor.
+It combines the **Widget** and the **Interaction Component** in a single place.
 
-Daha temiz bir mimari sunuyor.
+It eliminates unnecessary component clutter.
+
+It provides a cleaner overall architecture.
 
 ### Unreal Engine’in Widget Component’i Gereksiz Draw Call Üretiyor
 
