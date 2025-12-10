@@ -82,5 +82,50 @@ Açılan details panelinden ınterfaces bölümünü bulup Implemented Interface
 
 Actörünüzün sol tarafında fonksiyonlar bölümünün altında Interfaces bölümüne interact sistemine ait fonksiyonlar eklenecektir
 
+Sarı fonksiyonlar tetiklenebilir eventler
+Gri olanlar çağrılabilir bilgi tutan fonksiyonlar
+
 <img width="600" height="452" alt="image" src="https://github.com/user-attachments/assets/15c42314-1fb7-44de-99a1-c1d321181d1e" />
+
+İlk yapmamız gereken "Can Interact" fonksiyonuna çift tıklayıp etkileşim durumunu açmak
+
+<img width="600" height="448" alt="image" src="https://github.com/user-attachments/assets/2aed1865-0f1e-4c85-9620-5198aa9f5203" />
+
+Şimdi "Get Interact Display Info" fonksiyonuna çift tıklayıp Actörün bilgilerini doldurabiliriz 
+
+Önce return valueden Make Interact Display Info çekelim buraya sağ tıklayıp değişkende oluşturabilirsiniz
+
+<img width="600" height="479" alt="image" src="https://github.com/user-attachments/assets/e0979925-51ba-498c-b36f-2117cc38fd52" />
+
+Burda actörünüz bir envanter itemi ise envanter datasını çekip bağlayabilirsiniz
+
+Bir item iconu ekleyebilirsiniz item iconu yoksa tuş iconuda ekleyebilirsiniz tasarım tamamen size ait 
+İtem ismi ve item hakkında bilgi ekleyebilirsiniz
+İnteract Tipi "Press" yaparsanız hızlı etkileşimli bir actörünüz olur İnteract Tipini "hold" yaparsanız WBP_HUD_Interact bunu algılayıp etkileşim sistemi için progress barı aktifleşitrecektir
+
+<img width="591" height="532" alt="image" src="https://github.com/user-attachments/assets/a07bcbc9-0850-4d75-9b23-fa0fea504046" />
+
+Şimdi Eventlere geçelim Sarı renkli eventlere çift tıklarsanız eventler otomatik event grapınıza eklenir
+
+Burda ınteract Eventi karakterimizde bağladığımız "Interact Action" fonksiyonunun karşılığıdır
+On Focus Start Actöre baktığınızda tetiklenir
+On Focus End Actöre bakmayı bıraktığınızda tetiklenir
+
+Bunları kendi proje fikrinize göre kullanabilirsiniz
+
+On Focus Start ve On Focus End multiplayerda sadece oyuncunun kendisinde tetiklenir suncuya bilgi iletmez eğer iletmesini istiyorsanız bir multicast eventi bağlamanız gerekiyor
+
+Interact Eventi ise sunucu tarafından tetikleniyor
+
+<img width="630" height="403" alt="image" src="https://github.com/user-attachments/assets/09a189e5-1a4c-4694-9131-c987c1c3e968" />
+
+
+***
+
+
+> [!TIP]  
+> **Pluginde tüm bu sistemler için örnek actörler mevcut**
+
+<img width="595" height="301" alt="image" src="https://github.com/user-attachments/assets/e6c3c436-c3ce-4eb8-8c59-0e0453e9f51c" />
+
 
