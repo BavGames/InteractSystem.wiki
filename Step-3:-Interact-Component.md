@@ -72,3 +72,15 @@ If you want to visualize the interaction system, you can enable **Debug Trace**.
 > [!TIP]  
 > **Settings for actors you want to make interactable**
 
+Bir actörü etkileşimli yapmak için actörünüzün blueprint sınıfını açın ve class settings butonuna basın
+
+<img width="600" height="486" alt="image" src="https://github.com/user-attachments/assets/f8f896a1-81d6-4897-b959-6ac236d6ce9b" />
+
+Açılan details panelinden ınterfaces bölümünü bulup Implemented Interfaces kategorisindeki add butonuna basın çıkan arama kutusuna InteractInterface yazın burda çıkan InteractInterface sınıfını seçin
+
+<img width="600" height="294" alt="image" src="https://github.com/user-attachments/assets/3350b4c2-0c75-4ae8-8702-65310d3cc5a5" />
+
+Actörünüzün sol tarafında fonksiyonlar bölümünün altında Interfaces bölümüne interact sistemine ait fonksiyonlar eklenecektir
+
+<img width="600" height="452" alt="image" src="https://github.com/user-attachments/assets/15c42314-1fb7-44de-99a1-c1d321181d1e" />
+
