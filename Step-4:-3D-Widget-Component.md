@@ -82,4 +82,8 @@ daha hafif, daha hızlı, daha temiz ve multiplayer uyumlu bir çözüm gelişti
 
 
 ***
+<div align="center">
 
+### **$\textcolor{yellow}{💡NASIL\ KULLANILIR💡}$**
+
+</div>
