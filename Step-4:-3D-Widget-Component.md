@@ -140,79 +140,120 @@ In the future, I may add options such as choosing whether this widget component 
 These options will depend on customer requirements.
 
 
-**Visibility Mode** -> **Show on overlap** seçerseniz eğer çalışması için ufak bir iki ayar yapmamız gerekiyor.
+If you set **Visibility Mode → Show on Overlap**, a few small adjustments are required for it to work correctly.
 
-Öncelikle proje ayarlarına gidiyoruz 
+First, go to your **Project Settings**.
 
 <img width="700" height="388" alt="image" src="https://github.com/user-attachments/assets/2fd678f8-cabc-4e6e-92dd-087a6eacb6cb" />
 
-Proje ayarlarında Engine kategorisinin altında collision panelini açıyoruz
+
+In the Project Settings, open the **Collision** panel under the **Engine** category.
 
 <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/67a123d8-28b6-46f8-b73d-738d544ff276" />
 
-Burda Trace Chanel bölümüne New Trace Channel butonuna basıp yeni kanal ekliyoruz
 
-Kanal adı: WidgetTrace
-Default Response: Ignore
-Daha sonra **Accept **butonuna basıp kaydediyoruz
+In the **Trace Channels** section, click the **New Trace Channel** button to create a new channel.
+
+* **Channel Name:** `WidgetTrace`
+* **Default Response:** `Ignore`
+
+After setting these, click **Accept** to save the new channel.
+
 
 <img width="700" height="268" alt="image" src="https://github.com/user-attachments/assets/f170b969-7327-485f-9c1c-5037a7829fe5" />
 
-Şimdi plugins bölümünden Insteract System panelini açıyoruz
+
+Now, open the **Interact System** panel from the **Plugins** section.
+
 
 <img width="700" height="396" alt="image" src="https://github.com/user-attachments/assets/9374e829-4d96-4887-bcc3-12d54b624054" />
 
-Widget Interaction Channel bölümünden oluşturduğumuz trace kanalını seçiyoruz
+
+From the **Widget Interaction Channel** section, select the trace channel we just created.
 
 <img width="700" height="425" alt="image" src="https://github.com/user-attachments/assets/cd597a95-458c-434e-a85a-bf8360a7f9fc" />
 
-Etkileşim sistemi için son olarak karakterimize eklediğimiz "Interact Componentini" seçip "Enable Overlap Widget System" seçeneğini işaretliyoruz
-Artık WidgetSphere componentlerimiz etkileşim sistemine dahil edildilmiş olacaktır
+
+Finally, select the **Interact Component** that you added to your character and enable the **Enable Overlap Widget System** option.
+At this point, all **WidgetSphere** components in your project will be included in the interaction system.
+
 
 <img width="700" height="470" alt="image" src="https://github.com/user-attachments/assets/64a58ea7-d1f7-4e44-9923-a2ef34f37859" />
 
-Widget Componente ait fonksiyonların tanımı
 
-* On Focus Start
-> On Focus Start fonksiyonu Interact sistemi için geliştirildi ve Widget Componente eklenen UMarkerWidget içindeki On Focus Start fonksiyonunu çağırır
+## **Function Descriptions for the Widget Component**
 
-* On Focus End
-> On Focus End fonksiyonu Interact sistemi için geliştirildi ve Widget Componente eklenen UMarkerWidget içindeki On Focus End fonksiyonunu çağırır
+### **• On Focus Start**
 
-* Set Visiblity Widget
-> Set Visiblity Widget fonksiyonu Widget Componente eklenen widgetin görünürlüğünü açıp kapatmaya yarar
+> The *On Focus Start* function was developed for the Interact System.
+> It calls the **On Focus Start** function inside the **UMarkerWidget** assigned to this Widget Component.
 
-* Get Widget
-> Get Widget fonksiyonu Widget Componente eklenen widgeti çağırır
+---
 
-* Set Widget Data
-> Set Widget Data fonksiyonu UMarkerWidget içindeki **DisplayText** **IndicatorBody ** ve **IndicatorArrow** verileri güncellemek için ekledi tamamen multiplayer desteklidir
+### **• On Focus End**
 
-* Handle Possess for Local Player
-> Handle Possess for Local Player fonksiyonu eğer bu componentin sahibi bir karakter ise componente karakteri set etmek için kullanılır ve karakterin içindeki Event Possessed fonksiyonuna bağlanır
+> The *On Focus End* function was developed for the Interact System.
+> It calls the **On Focus End** function inside the **UMarkerWidget** assigned to this Widget Component.
 
-* String to Color
-> String to Color bir yazının renk karşılığını verir örnek BavGames yazısının karşılığı Kırmızı ise sürekli size kırmızı rengi döndürecektir bunu eklememizin nedeni karakterin içine eklenen widget komponentin örnek vermek gerekirsek **IndicatorBody ** ve **IndicatorArrow** renglerini kullanıcının ismine göre özel olarak belirlemektir
+---
+
+### **• Set Visibility Widget**
+
+> The *Set Visibility Widget* function is used to toggle the visibility of the widget assigned to the Widget Component.
+
+---
+
+### **• Get Widget**
+
+> The *Get Widget* function returns the widget associated with this Widget Component.
+
+---
+
+### **• Set Widget Data**
+
+> The *Set Widget Data* function updates the **DisplayText**, **IndicatorBody**, and **IndicatorArrow** properties inside the **UMarkerWidget**.
+> This function is fully multiplayer-supported.
+
+---
+
+### **• Handle Possess for Local Player**
+
+> The *Handle Possess for Local Player* function is used when the owner of this component is a character.
+> It sets the character reference and binds to the character’s **Event Possessed** function.
+
+---
+
+### **• String to Color**
+
+> The *String to Color* function returns a color based on a given string.
+> For example, if the name *“BavGames”* is mapped to the color **Red**, this function will always return the same color for that string.
+> This is primarily used to assign unique colors—such as **IndicatorBody** and **IndicatorArrow**—based on the player’s name when the Widget Component is added to player characters.
+
 
 <img width="600" height="607" alt="image" src="https://github.com/user-attachments/assets/0ada0f70-85ec-4fad-b6d0-b3f4750e5dba" />
 
-Aşağıdaki resimde Set Widget Data fonksiyonunun nasıl kullandığını göstermekteyiz 
-Marker Widget sınıfından oluşturduğumuz widget blueprint içine **DisplayText** **IndicatorBody ** ve **IndicatorArrow** isminde text ve resim eklediğimizde widget componentiniz bunları otomatik algılayacaktır eklemezseniz algılamaz ama eklemek zorunda değilsiniz oyun projenize bağlı tamamen nasıl kurmak isterseniz öyle kurabilirsiniz
+
+In the image below, we show how the **Set Widget Data** function is used.
+When you create a widget blueprint based on the **Marker Widget** class and add variables or UI elements named **DisplayText**, **IndicatorBody**, and **IndicatorArrow**, the Widget Component will automatically detect them.
+If you do not add these elements, the component will simply ignore them — adding them is optional and fully depends on how you want to structure your game project.
 
 <img width="600" height="303" alt="image" src="https://github.com/user-attachments/assets/e1a8707d-d1c9-4828-adb9-569d707e03bc" />
 
-Aşağıdaki resimde Set Widget Data fonksiyonundan gelen new color nelere işleneceğini seçmeniz için ek bir özelik ekledik
+
+In the image below, we added an additional feature that lets you choose where the **New Color** coming from the **Set Widget Data** function will be applied.
 
 <img width="600" height="345" alt="image" src="https://github.com/user-attachments/assets/a28c17fe-936d-4042-a3cb-47658f0325ba" />
 
-Ayrıca Widget Marker blueprintinden çağırabileceğiniz fonksiyonlar aşağıdadır
+
+Additionally, the functions you can call from the **Widget Marker** blueprint are listed below:
 
 <img width="600" height="363" alt="image" src="https://github.com/user-attachments/assets/5ea4693f-0d31-4641-8244-696e354705bc" />
 
 
-
-> [!NOTE]  
-> **Unutmamanız gereken birşey Yukarda anlatılanlar sadece sistemin kurulumu içindi bütün özelikleri kapsamaz. sistemin bütün özelikleri _Plugins/InteractSystem/Content/ExampleInteractActors/WorldInteract/_ klasöründe hazırladığımız örnek actörlerde bulunmaktadır**
+> [!NOTE]
+> **Keep in mind that the explanations above cover only the setup of the system and do not include all available features.
+> All features of the system can be found in the example actors located in:**
+> *`Plugins/InteractSystem/Content/ExampleInteractActors/WorldInteract/`*
 
 <img width="600" height="249" alt="image" src="https://github.com/user-attachments/assets/a25f97ad-491f-4eb8-bab4-a3943adde33d" />
 
