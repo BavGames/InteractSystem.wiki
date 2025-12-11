@@ -153,8 +153,27 @@ Widget Componente ait fonksiyonların tanımı
 > Get Widget fonksiyonu Widget Componente eklenen widgeti çağırır
 
 * Set Widget Data
+> Set Widget Data fonksiyonu UMarkerWidget içindeki **DisplayText** **IndicatorBody ** ve **IndicatorArrow** verileri güncellemek için ekledi tamamen multiplayer desteklidir
+
 * Handle Possess for Local Player
+> Handle Possess for Local Player fonksiyonu eğer bu componentin sahibi bir karakter ise componente karakteri set etmek için kullanılır ve karakterin içindeki Event Possessed fonksiyonuna bağlanır
+
 * String to Color
+> String to Color bir yazının renk karşılığını verir örnek BavGames yazısının karşılığı Kırmızı ise sürekli size kırmızı rengi döndürecektir bunu eklememizin nedeni karakterin içine eklenen widget komponentin örnek vermek gerekirsek **IndicatorBody ** ve **IndicatorArrow** renglerini kullanıcının ismine göre özel olarak belirlemektir
 
 <img width="600" height="607" alt="image" src="https://github.com/user-attachments/assets/0ada0f70-85ec-4fad-b6d0-b3f4750e5dba" />
+
+Aşağıdaki resimde Set Widget Data fonksiyonunun nasıl kullandığını göstermekteyiz 
+Marker Widget sınıfından oluşturduğumuz widget blueprint içine **DisplayText** **IndicatorBody ** ve **IndicatorArrow** isminde text ve resim eklediğimizde widget componentiniz bunları otomatik algılayacaktır eklemezseniz algılamaz ama eklemek zorunda değilsiniz oyun projenize bağlı tamamen nasıl kurmak isterseniz öyle kurabilirsiniz
+
+<img width="600" height="303" alt="image" src="https://github.com/user-attachments/assets/e1a8707d-d1c9-4828-adb9-569d707e03bc" />
+
+Aşağıdaki resimde Set Widget Data fonksiyonundan gelen new color nelere işleneceğini seçmeniz için ek bir özelik ekledik
+
+<img width="600" height="345" alt="image" src="https://github.com/user-attachments/assets/a28c17fe-936d-4042-a3cb-47658f0325ba" />
+
+Ayrıca Widget Marker blueprintinden çağırabileceğiniz fonksiyonlar aşağıdadır
+
+<img width="600" height="363" alt="image" src="https://github.com/user-attachments/assets/5ea4693f-0d31-4641-8244-696e354705bc" />
+
 
