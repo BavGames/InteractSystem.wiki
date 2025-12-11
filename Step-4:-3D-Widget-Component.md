@@ -85,23 +85,46 @@ As a result, we created a solution that is lighter, faster, cleaner, and fully m
 
 ***
 
-Widget Componenti kullanmak için **Actör klas** veya **Karakter klas** blueprintinizi açıp komponentler kısmındaki **add** butonuna basın ve arama yerine Widget sphere yazın ve çıkan komponente tıklayarak klasınıza ekleyin
+To use the Widget Component, open your **Actor class** or **Character class** blueprint, go to the Components panel, click the **Add** button, and type **Widget Sphere** into the search box.
+Then, select the component from the list to add it to your class.
 
 <img width="700" height="316" alt="image" src="https://github.com/user-attachments/assets/5813241b-0d56-4bee-975f-9a8a8361a8d0" />
 
-Widget sphere componenti seçip Sağ tarafta bulunan details panelinden ayarlarını istediğiniz gibi değiştirebilirsiniz
+You can select the **Widget Sphere Component** and adjust its settings from the **Details** panel on the right.
 
-Marker Widget Class: (Gösterilecek widget sadece hazırladığımız "Marker Widget" sınıfını desteklemektedir)
-Screen Mode: (Widgetin ekrandan çıkıp çıkmayacağını belirler eğer Clamp to Screen seçerseniz widget ekrana yapışacaktır)
+### **Marker Widget Class**
 
-Visibility Mode: (Widgetin görünürlük durumunu belirler Show on overlap sadece widgete yaklaştığınızda görünür Show on focus sadece widgete baktığınızda görünür Basic UMG ise sürekli görünür)
-Hide from Owner Player: (Bu seçeneği işaretlerseniz widgetin sahip olduğu oyuncu bu widgeti göremez bu mod karakterlerin kafasında görünen isim healt bar s için eklendi)
+The widget to be displayed. (Only the custom *“Marker Widget”* class is supported.)
 
-Distance Visibility Mode: (Bu mod widgetin mesafeye göre görünüp görünmeyeceğini belirler örnek min distance 500 yaparsanız ve widget ile aranızdaki mesafe 499 widget gizlenir)
+### **Screen Mode**
 
-Bu modların farklı özelikleride var ben burda basit kurulum ayarlarını yazdım sayfanın en aşağısında bu sistem için hazırladığım örnek dosyalar ile ilgili bilgiler ekleyecem örnek dosyalarda sistemin tamamını kapsayan ayarlar var
+Determines whether the widget can move off-screen.
+If set to **Clamp to Screen**, the widget will remain fixed to the screen edges.
 
-Artık widget component ayarları hazır
+### **Visibility Mode**
+
+Controls when the widget becomes visible:
+
+* **Show on Overlap** – Visible only when you are close to the widget.
+* **Show on Focus** – Visible only when you look directly at the widget.
+* **Basic UMG** – Always visible.
+
+### **Hide from Owner Player**
+
+If enabled, the owning player will not see this widget.
+(This mode was added for nameplates and health bars that appear above characters’ heads.)
+
+### **Distance Visibility Mode**
+
+Controls visibility based on distance.
+For example, if **Min Distance** is set to 500 and your distance to the widget becomes 499, the widget will become hidden.
+
+These modes also include additional advanced features, but here we only covered the basic setup.
+At the bottom of the page, I will include information about the example files I prepared for this system.
+Those files contain the full configuration covering every feature.
+
+Your Widget Component setup is now complete.
+
 
 <img width="700" height="387" alt="image" src="https://github.com/user-attachments/assets/66af6e15-610f-4ab2-9df0-82ca1b264d3a" />
 
