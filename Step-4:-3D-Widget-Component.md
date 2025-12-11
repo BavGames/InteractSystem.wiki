@@ -132,3 +132,8 @@ Daha sonra **Accept **butonuna basıp kaydediyoruz
 Widget Interaction Channel bölümünden oluşturduğumuz trace kanalını seçiyoruz
 
 <img width="700" height="425" alt="image" src="https://github.com/user-attachments/assets/cd597a95-458c-434e-a85a-bf8360a7f9fc" />
+
+Etkileşim sistemi için son olarak karakterimize eklediğimiz "Interact Componentini" seçip "Enable Overlap Widget System" seçeneğini işaretliyoruz
+
+<img width="700" height="470" alt="image" src="https://github.com/user-attachments/assets/64a58ea7-d1f7-4e44-9923-a2ef34f37859" />
+
