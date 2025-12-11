@@ -176,6 +176,8 @@ Ayrıca Widget Marker blueprintinden çağırabileceğiniz fonksiyonlar aşağı
 
 <img width="600" height="363" alt="image" src="https://github.com/user-attachments/assets/5ea4693f-0d31-4641-8244-696e354705bc" />
 
+
+
 > [!NOTE]  
 > **Unutmamanız gereken birşey Yukarda anlatılanlar sadece sistemin kurulumu içindi bütün özelikleri kapsamaz. sistemin bütün özelikleri _Plugins/InteractSystem/Content/ExampleInteractActors/WorldInteract/_ klasöründe hazırladığımız örnek actörlerde bulunmaktadır**
 
