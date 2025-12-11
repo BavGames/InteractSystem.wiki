@@ -84,3 +84,51 @@ As a result, we created a solution that is lighter, faster, cleaner, and fully m
 </div>
 
 ***
+
+Widget Componenti kullanmak için **Actör klas** veya **Karakter klas** blueprintinizi açıp komponentler kısmındaki **add** butonuna basın ve arama yerine Widget sphere yazın ve çıkan komponente tıklayarak klasınıza ekleyin
+
+<img width="700" height="316" alt="image" src="https://github.com/user-attachments/assets/5813241b-0d56-4bee-975f-9a8a8361a8d0" />
+
+Widget sphere componenti seçip Sağ tarafta bulunan details panelinden ayarlarını istediğiniz gibi değiştirebilirsiniz
+
+Marker Widget Class: (Gösterilecek widget sadece hazırladığımız "Marker Widget" sınıfını desteklemektedir)
+Screen Mode: (Widgetin ekrandan çıkıp çıkmayacağını belirler eğer Clamp to Screen seçerseniz widget ekrana yapışacaktır)
+
+Visibility Mode: (Widgetin görünürlük durumunu belirler Show on overlap sadece widgete yaklaştığınızda görünür Show on focus sadece widgete baktığınızda görünür Basic UMG ise sürekli görünür)
+Hide from Owner Player: (Bu seçeneği işaretlerseniz widgetin sahip olduğu oyuncu bu widgeti göremez bu mod karakterlerin kafasında görünen isim healt bar s için eklendi)
+
+Distance Visibility Mode: (Bu mod widgetin mesafeye göre görünüp görünmeyeceğini belirler örnek min distance 500 yaparsanız ve widget ile aranızdaki mesafe 499 widget gizlenir)
+
+Bu modların farklı özelikleride var ben burda basit kurulum ayarlarını yazdım sayfanın en aşağısında bu sistem için hazırladığım örnek dosyalar ile ilgili bilgiler ekleyecem örnek dosyalarda sistemin tamamını kapsayan ayarlar var
+
+Artık widget component ayarları hazır
+
+<img width="700" height="387" alt="image" src="https://github.com/user-attachments/assets/66af6e15-610f-4ab2-9df0-82ca1b264d3a" />
+
+Bir actöre Bu widget componenti eklediğinizde interact sistemi artık bu widget componenti algılayacak ve arayüzde sabit duran etkileşim arayüzünü artık çalıştırmayacaktır bu yüzden Arayüzde gözüken ınsteract sistemini kullanmak istiyorsanız bu widget componenti iteme eklemeyin eğer arayüzde sabit görünen etkileşim paneli yerine bu widget componenti görmek istiyorsanız widget componenti actörünüze eklemeniz yeterli olacaktor belki ilerde bu widget componentin bir etkileşim widgetimi yoksa sadece bilgi veya marker amacımı taşıyacak gibi seçenekler eklerim bu seçenekler müşteri isteğine bağlı olacaktır
+
+**Visibility Mode** -> **Show on overlap** seçerseniz eğer çalışması için ufak bir iki ayar yapmamız gerekiyor.
+
+Öncelikle proje ayarlarına gidiyoruz 
+
+<img width="700" height="388" alt="image" src="https://github.com/user-attachments/assets/2fd678f8-cabc-4e6e-92dd-087a6eacb6cb" />
+
+Proje ayarlarında Engine kategorisinin altında collision panelini açıyoruz
+
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/67a123d8-28b6-46f8-b73d-738d544ff276" />
+
+Burda Trace Chanel bölümüne New Trace Channel butonuna basıp yeni kanal ekliyoruz
+
+Kanal adı: WidgetTrace
+Default Response: Ignore
+Daha sonra **Accept **butonuna basıp kaydediyoruz
+
+<img width="700" height="268" alt="image" src="https://github.com/user-attachments/assets/f170b969-7327-485f-9c1c-5037a7829fe5" />
+
+Şimdi plugins bölümünden Insteract System panelini açıyoruz
+
+<img width="700" height="396" alt="image" src="https://github.com/user-attachments/assets/9374e829-4d96-4887-bcc3-12d54b624054" />
+
+Widget Interaction Channel bölümünden oluşturduğumuz trace kanalını seçiyoruz
+
+<img width="700" height="425" alt="image" src="https://github.com/user-attachments/assets/cd597a95-458c-434e-a85a-bf8360a7f9fc" />
