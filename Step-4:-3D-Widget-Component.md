@@ -138,5 +138,14 @@ Artık WidgetSphere componentlerimiz etkileşim sistemine dahil edildilmiş olac
 
 <img width="700" height="470" alt="image" src="https://github.com/user-attachments/assets/64a58ea7-d1f7-4e44-9923-a2ef34f37859" />
 
+Widget Componente ait fonksiyonların tanımı
+On Focus Start
+On Focus End
+Set Visiblity Widget
+Get Widget
+Set Widget Data
+Handle Possess for Local Player
+String to Color
+
 <img width="600" height="607" alt="image" src="https://github.com/user-attachments/assets/0ada0f70-85ec-4fad-b6d0-b3f4750e5dba" />
 
