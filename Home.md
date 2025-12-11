@@ -20,9 +20,8 @@ It brings AAA-quality interaction mechanics to both single-player and multiplaye
 [![](https://img.shields.io/badge/INSTAGRAM-orange?style=for-the-badge)](https://www.instagram.com/bavgames_/)
 [![](https://img.shields.io/badge/LINKEDIN-blue?style=for-the-badge)](https://www.linkedin.com/in/cehennem-aslan%C4%B1/)
 
-[![](https://markdown-videos-api.jorgenkh.no/youtube/smVox9ZkMCM)](https://youtu.be/smVox9ZkMCM)
-[![Video Title](https://img.youtube.com/vi/smVox9ZkMCM/0.jpg)](https://www.youtube.com/watch?v=smVox9ZkMCM)
-[![Watch the video](https://img.youtube.com/vi/smVox9ZkMCM/0.jpg)](https://www.youtube.com/watch?v=smVox9ZkMCM)
+[![](https://markdown-videos-api.jorgenkh.no/youtube/smVox9ZkMCM)](https://www.youtube.com/embed/smVox9ZkMCM)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/smVox9ZkMCM" frameborder="0" allowfullscreen></iframe>
 ***
 <div align="center">
 
