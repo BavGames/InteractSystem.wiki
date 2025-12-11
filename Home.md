@@ -21,7 +21,9 @@ It brings AAA-quality interaction mechanics to both single-player and multiplaye
 [![](https://img.shields.io/badge/LINKEDIN-blue?style=for-the-badge)](https://www.linkedin.com/in/cehennem-aslan%C4%B1/)
 
 [![](https://markdown-videos-api.jorgenkh.no/youtube/smVox9ZkMCM)](https://www.youtube.com/embed/smVox9ZkMCM)
-<iframe width="560" height="315" src="https://www.youtube.com/embed/smVox9ZkMCM" frameborder="0" allowfullscreen></iframe>
+
+[<img src="https://img.youtube.com/vi/smVox9ZkMCM/maxresdefault.jpg" width="50%">](https://youtu.be/smVox9ZkMCM)
+
 ***
 <div align="center">
 
