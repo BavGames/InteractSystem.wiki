@@ -128,7 +128,17 @@ Your Widget Component setup is now complete.
 
 <img width="700" height="387" alt="image" src="https://github.com/user-attachments/assets/66af6e15-610f-4ab2-9df0-82ca1b264d3a" />
 
-Bir actöre Bu widget componenti eklediğinizde interact sistemi artık bu widget componenti algılayacak ve arayüzde sabit duran etkileşim arayüzünü artık çalıştırmayacaktır bu yüzden Arayüzde gözüken ınsteract sistemini kullanmak istiyorsanız bu widget componenti iteme eklemeyin eğer arayüzde sabit görünen etkileşim paneli yerine bu widget componenti görmek istiyorsanız widget componenti actörünüze eklemeniz yeterli olacaktor belki ilerde bu widget componentin bir etkileşim widgetimi yoksa sadece bilgi veya marker amacımı taşıyacak gibi seçenekler eklerim bu seçenekler müşteri isteğine bağlı olacaktır
+When you add this Widget Component to an actor, the interact system will start detecting this widget instead of the default fixed interaction UI.
+Because of this, the standard interaction panel that appears on the screen will no longer be triggered.
+
+So:
+
+* If you want to **use the default interaction UI**, **do not** add this Widget Component to your item.
+* If you want to **replace the default fixed interaction UI** with this custom Widget Component, simply add the component to your actor — that’s all you need to do.
+
+In the future, I may add options such as choosing whether this widget component represents an **interaction widget**, or if it should function only as an **info/marker widget**.
+These options will depend on customer requirements.
+
 
 **Visibility Mode** -> **Show on overlap** seçerseniz eğer çalışması için ufak bir iki ayar yapmamız gerekiyor.
 
