@@ -33,3 +33,30 @@ Eğer isterseniz **Use Sense Cooldown** fonksiyonunuda bağlayabilirsiniz böyle
 
 <img width="650" height="414" alt="image" src="https://github.com/user-attachments/assets/87862e0e-1830-444f-9e79-f38505d7268e" />
 
+
+***
+
+Şimdi actörlerin algılama ayarlarını yapalım
+
+Daha önce oluşturduğumuz InteractActör blueprint klasınımızı açalım ve ınterfaces bölümünden **Use Sense** eventine çift tıklayalım
+
+<img width="650" height="334" alt="image" src="https://github.com/user-attachments/assets/65058d65-8f73-444e-92a6-61e1b0594d35" />
+
+Burda biz basit post proccess materyali bağladık siz marker animasyon veya değişik bir tasarım uygulayabilirsiniz
+
+<img width="900" height="416" alt="image" src="https://github.com/user-attachments/assets/c2bc74ee-933b-4d15-bebb-9adc9847d268" />
+
+**Post Proccess** materyalini bağlamak için haritaya bir **PostProcessVolume** ekleyebilirsiniz
+
+<img width="700" height="535" alt="image" src="https://github.com/user-attachments/assets/5d99a69a-0963-4261-a434-e0bb4baed44d" />
+
+Yada actörünüzün blueprint klasına post process ekleyebilirsiniz
+
+<img width="700" height="233" alt="image" src="https://github.com/user-attachments/assets/8ab4467d-366c-4c13-9911-7296b568d2be" />
+
+Şimdi eklediğiniz PostProcessVolümeyi seçip detaylar paneline materyal ekleyin biz basit **M_Outline** adında bir materyal ekledik siz bunu kendinize göre geliştirebilirsiniz
+
+<img width="700" height="511" alt="image" src="https://github.com/user-attachments/assets/dc0cf028-2025-483c-af8f-211928f01f98" />
+
+Sense sisteminin kurulumu bu kadar artık actörü sahneye sürükleyip test edebilirsiniz
+
