@@ -22,6 +22,7 @@ It brings AAA-quality interaction mechanics to both single-player and multiplaye
 
 [![](https://markdown-videos-api.jorgenkh.no/youtube/smVox9ZkMCM.gif?width=520&height=300&duration=500)](https://www.youtube.com/watch/smVox9ZkMCM)
 
+[![Video](https://markdown-videos-api.jorgenkh.no/url?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DsmVox9ZkMCM)](https://www.youtube.com/watch?v=smVox9ZkMCM)
 
 ***
 <div align="center">
