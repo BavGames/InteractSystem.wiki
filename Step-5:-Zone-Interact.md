@@ -53,9 +53,10 @@ We have provided a sample Data Table structure for configuring zone settings.
 To keep things simple, you can create a separate Data Table for each map if you prefer.
 However, all Data Tables must be created using the **ZoneData** class.
 
-<img width="650" height="407" alt="image" src="https://github.com/user-attachments/assets/7c4ff163-cc06-4c85-9413-0b66edd7f693" />
+<img width="650" height="403" alt="image" src="https://github.com/user-attachments/assets/7baea186-9ce3-4a2e-ac97-e00e0bde98f7" />
 
-The Zone Interact setup is now complete, so let's talk about the **DT_ZonesData** settings.
+
+The Zone Interact setup is now complete, so let's talk about the **DT_InteractZoneData** settings.
 
 ### **Zone Name**
 
