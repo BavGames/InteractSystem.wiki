@@ -136,8 +136,10 @@ So:
 * If you want to **use the default interaction UI**, **do not** add this Widget Component to your item.
 * If you want to **replace the default fixed interaction UI** with this custom Widget Component, simply add the component to your actor — that’s all you need to do.
 
-In the future, I may add options such as choosing whether this widget component represents an **interaction widget**, or if it should function only as an **info/marker widget**.
-These options will depend on customer requirements.
+Update:
+If the newly added Disable Interact System option is enabled, the InteractComponent will no longer detect this widget component, and the widget will appear in the world only as a marker or a regular widget.
+
+<img width="700" height="321" alt="image" src="https://github.com/user-attachments/assets/1090e55b-3616-4b80-aba5-e81a4c311a71" />
 
 
 If you set **Visibility Mode → Show on Overlap**, a few small adjustments are required for it to work correctly.
