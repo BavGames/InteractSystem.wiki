@@ -8,7 +8,7 @@ Open your project.
 
 Navigate to **Edit → Plugins** in your project.
 
-<img width="496" height="439" alt="image" src="https://github.com/user-attachments/assets/2b233200-06d0-43fb-9ba0-571cce1545b0" />
+<img width="691" height="406" alt="image" src="https://github.com/user-attachments/assets/84be5ea3-b105-496b-a2b9-fccbbf1afdb1" />
 
 ***
 
