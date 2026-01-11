@@ -89,7 +89,7 @@ Under the **Functions** section on the left side of your actor’s blueprint, a 
 * **Yellow functions** are event functions that will be triggered by the system.
 * **Gray functions** are callable functions that provide information to the system.
 
-<img width="600" height="452" alt="image" src="https://github.com/user-attachments/assets/15c42314-1fb7-44de-99a1-c1d321181d1e" />
+<img width="600" height="585" alt="image" src="https://github.com/user-attachments/assets/1db74de0-8524-4cf7-8c53-12789854821d" />
 
 The first thing you need to do is double-click the **Can Interact** function and enable the interaction state.
 
